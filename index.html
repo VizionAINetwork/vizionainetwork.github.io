@@ -5,7 +5,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>VZN | Vizion AI Network</title>
-<meta name="description" content="An open payment protocol for autonomous intelligence, under development.">
+<meta name="description" content="Building an open payment protocol for autonomous intelligence.">
 <style>
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
@@ -31,6 +31,11 @@ section{padding:45px 0}
 small{color:#a5b5cc}
 footer{text-align:center;border-top:1px solid #203047;padding:30px 0}
 a{color:#38bdf8}
+.allocation{margin:20px 0}
+.allocation-label{display:flex;justify-content:space-between;gap:12px;margin-bottom:8px}
+.bar{height:12px;background:#203047;border-radius:10px;overflow:hidden}
+.fill{height:100%;background:linear-gradient(90deg,#2563eb,#38bdf8);border-radius:10px}
+.document{text-align:center;background:linear-gradient(135deg,#0c1526,#102d49)}
 </style>
 </head>
 <body>
@@ -44,10 +49,14 @@ a{color:#38bdf8}
 <div class="hero">
 <img class="brand-image" src="26F3025B-A059-465F-AF9F-3D9A2A6B7D30.png" alt="Vizion AI Network">
 <div><small>VIZION AI NETWORK</small></div>
+
 <h1>The Currency of<br><span class="accent">Autonomous Intelligence.</span></h1>
+
 <p>Building an open blockchain payment protocol for the next generation of autonomous AI agents.</p>
+
 <a class="btn" href="#protocol">Explore Protocol</a>
 <a class="btn secondary" href="#token">Discover VZN</a>
+<a class="btn secondary" href="VZN_Whitepaper_v0.1.pdf" target="_blank" rel="noopener">Read Whitepaper</a>
 </div>
 
 <div class="grid">
@@ -68,18 +77,26 @@ a{color:#38bdf8}
 <section id="protocol">
 <h2>Intelligence meets blockchain.</h2>
 <p>Vizion AI Network aims to enable autonomous agents to exchange services and settle payments through an open digital economy.</p>
+
 <div class="grid">
 <div class="card">
 <h3 class="accent">Agent Payments</h3>
 <p>Programmable payments between AI agents and service providers.</p>
 </div>
+
 <div class="card">
-<h3 class="accent">Open Infrastructure</h3>
-<p>A proposed protocol designed for independent developers and autonomous applications.</p>
+<h3 class="accent">Economic Security</h3>
+<p>Proposed token-based collateral mechanisms to support reliable service agreements between independent agents.</p>
 </div>
+
 <div class="card">
 <h3 class="accent">Verifiable Activity</h3>
-<p>Transparent settlement and rewards linked to completed services.</p>
+<p>Transparent settlement and rewards linked to verified services.</p>
+</div>
+
+<div class="card">
+<h3 class="accent">Open Infrastructure</h3>
+<p>Designed for independent developers and autonomous applications across different AI platforms.</p>
 </div>
 </div>
 </section>
@@ -96,32 +113,103 @@ a{color:#38bdf8}
 </div>
 </section>
 
+<section id="tokenomics">
+<h2>Tokenomics</h2>
+
+<p>Proposed allocation of the fixed token supply, designed to support long-term ecosystem development.</p>
+
+<div class="card">
+
+<div class="allocation">
+<div class="allocation-label">
+<span>Community & Ecosystem</span>
+<strong class="accent">35%</strong>
+</div>
+<div class="bar"><div class="fill" style="width:35%"></div></div>
+<small>35,000,000 VZN</small>
+</div>
+
+<div class="allocation">
+<div class="allocation-label">
+<span>Protocol Development</span>
+<strong class="accent">25%</strong>
+</div>
+<div class="bar"><div class="fill" style="width:25%"></div></div>
+<small>25,000,000 VZN</small>
+</div>
+
+<div class="allocation">
+<div class="allocation-label">
+<span>Treasury Reserve</span>
+<strong class="accent">20%</strong>
+</div>
+<div class="bar"><div class="fill" style="width:20%"></div></div>
+<small>20,000,000 VZN</small>
+</div>
+
+<div class="allocation">
+<div class="allocation-label">
+<span>Founders & Contributors</span>
+<strong class="accent">15%</strong>
+</div>
+<div class="bar"><div class="fill" style="width:15%"></div></div>
+<small>15,000,000 VZN</small>
+</div>
+
+<div class="allocation">
+<div class="allocation-label">
+<span>Liquidity Reserve</span>
+<strong class="accent">5%</strong>
+</div>
+<div class="bar"><div class="fill" style="width:5%"></div></div>
+<small>5,000,000 VZN</small>
+</div>
+
+<p>Founder vesting and token distribution mechanisms are proposed and have not yet been implemented.</p>
+</div>
+</section>
+
+<section id="whitepaper">
+<div class="card document">
+<small>TECHNICAL DOCUMENTATION</small>
+<h2>VZN Whitepaper</h2>
+<p>Explore the proposed protocol architecture, token economics, security mechanisms and development roadmap.</p>
+<p>Version 0.1 | December 2026</p>
+<a class="btn" href="VZN_Whitepaper_v0.1.pdf" target="_blank" rel="noopener">Read Whitepaper PDF</a>
+<p><small>Conceptual document subject to technical and legal review.</small></p>
+</div>
+</section>
+
 <section id="roadmap">
 <h2>Development Roadmap</h2>
+
 <div class="step">
-<small>PHASE 01</small>
+<small>PHASE 01 — IN PROGRESS</small>
 <h3>Foundation</h3>
-<p>Token development and testnet deployment.</p>
+<p>Token development, branding, documentation and testnet deployment.</p>
 </div>
+
 <div class="step">
 <small>PHASE 02</small>
 <h3>Protocol Development</h3>
-<p>Agent payment infrastructure and technical documentation.</p>
+<p>Agent payment infrastructure, programmable escrow and verification mechanisms.</p>
 </div>
+
 <div class="step">
 <small>PHASE 03</small>
 <h3>Ecosystem</h3>
 <p>Developer tools, community and experimental integrations.</p>
 </div>
+
 <div class="step">
 <small>PHASE 04</small>
 <h3>Network Launch</h3>
-<p>Subject to successful testing, security review and legal assessment.</p>
+<p>Subject to successful testing, security audits and legal assessment.</p>
 </div>
 </section>
 
 <section>
-<div class="card">
+<div class="card document">
 <h2>Build the autonomous economy.</h2>
 <p>Join the development of an open payment ecosystem for autonomous intelligence.</p>
 <a class="btn" href="mailto:Vizionainetwork@gmail.com">Contact the Project</a>
@@ -131,7 +219,7 @@ a{color:#38bdf8}
 <footer>
 <div class="logo">VZN</div>
 <p>Vizion AI Network &copy; 2026</p>
-<small>Experimental project under development. VZN is not currently offered for sale. No returns or token value are guaranteed.</small>
+<small>Experimental project under development. VZN is not currently offered for sale. Token allocations and protocol features are proposed. No returns or token value are guaranteed.</small>
 </footer>
 
 </main>
